@@ -1,0 +1,28 @@
+# BI_DataObject - Wiki
+
+### Naming Convention
+This project follows the naming conventions specific to Java. [Here is a link to these conventions on the Oracle site](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html).
+
+### Branches Strategy
+
+By default, there are two branches: **main and develop**. Main is the branch currently in production, develop is based on the same branch. 
+
+To add a new feature, please create a branch from develop using Gitflow. [[To the Gitflow guide](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+
+### Choice of technologies
+
+#### Java
+
+I chose to code this project because Google offers an SDK for all their tools as well as documentation in Java with examples of code in this language and also because of my personal preferences.
+
+#### Google Cloud Vision API - Label Detection
+
+I started my project with the Face Detection API, which provided information that was much less relevant to our project. So I modified my code slightly to use the Label Detector API, which this time produced data that was very relevant to process. 
+
+#### Google Gson 
+
+Google's Gson library is used to convert Java objects into their JSON representation and vice versa, making it easier to work with JSON data in Java applications. There was no need for me to spend time re-implementing such tools myself, and knowing that I'm already working with Google's tools in the project, this library fits perfectly into my ecosystem. 
+
+### Commit Rules
+
+I use very simple commit rules. The commit message **starts with an infinitive verb and describes the added/deleted content clearly in one sentence**. If your commit requires two sentences because the code added modifies two things, please make two separate commits. This is to improve readability and also simplify versioning.
