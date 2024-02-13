@@ -3,6 +3,9 @@
 ### Naming Convention
 This project follows the naming conventions specific to Java. [Here is a link to these conventions on the Oracle site](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html).
 
+#### Tests
+This project follows the naming conventions specific to jUnit. [Here is a link to these conventions](https://junit.org/junit5/docs/current/user-guide/#writing-tests)
+
 ### Branches Strategy
 
 By default, there are two branches: **main and develop**. Main is the branch currently in production, develop is based on the same branch. 
@@ -13,9 +16,9 @@ To add a new feature, please create a branch from develop using Gitflow. [[To th
 
 #### Java
 
-I chose to code this project because Google offers an SDK for all their tools as well as documentation in Java with examples of code in this language and also because of my personal preferences.
+I chose to code this project because Google offers an SDK for all their tools as well as documentation in Java with examples of code in this language and also because of my personal preferences.  Despite the years, Java is still a widely used language, as confirmed by [Github Octoverse](https://octoverse.github.com/2022/top-programming-languages).
 
-#### Google Cloud Vision API - Label Detection
+#### Google Cloud Vision API V1 - Label Detection
 
 I started my project with the Face Detection API, which provided information that was much less relevant to our project. So I modified my code slightly to use the Label Detector API, which this time produced data that was very relevant to process. 
 
@@ -26,3 +29,12 @@ Google's Gson library is used to convert Java objects into their JSON representa
 ### Commit Rules
 
 I use very simple commit rules. The commit message **starts with an infinitive verb and describes the added/deleted content clearly in one sentence**. If your commit requires two sentences because the code added modifies two things, please make two separate commits. This is to improve readability and also simplify versioning.
+
+### Bibliography
+
+[Google Cloud Storage](https://cloud.google.com/java/docs/reference/google-cloud-storage/latest/overview)
+
+[Google Cloud Vision API v1](https://cloud.google.com/vision/docs/labels)
+
+[jUnit](https://junit.org/junit5/docs/current/user-guide/#writing-tests)
+
